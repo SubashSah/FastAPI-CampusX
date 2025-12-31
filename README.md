@@ -1,0 +1,1 @@
+Completed tutorial upto video 8 from CampusX. From video 9 onwards remaining (Improving the FastAPI API)
